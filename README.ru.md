@@ -1,5 +1,11 @@
 [English](README.md) · **Русский**
 
+> **Переехало.** Палитра лежит в `packages/inspector/src/shared/ui/tokens/tokens.css` репозитория
+> [`evgkch/machjs`](https://github.com/evgkch/machjs/tree/master/packages/inspector/src/shared/ui/tokens)
+> вместе со своей историей. Инспектор публикует её как
+> [`@evgkch/machjs-inspector/tokens.css`](https://www.npmjs.com/package/@evgkch/machjs-inspector).
+> Этот репозиторий заархивирован и не обновляется.
+
 # fsmjs tokens
 
 Общий словарь оформления инструментов fsmjs: палитра, типографика, шаги отступов, радиусы,

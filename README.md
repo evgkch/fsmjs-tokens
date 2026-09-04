@@ -1,5 +1,11 @@
 **English** · [Русский](README.ru.md)
 
+> **Moved.** The palette is now `packages/inspector/src/shared/ui/tokens/tokens.css` in
+> [`evgkch/machjs`](https://github.com/evgkch/machjs/tree/master/packages/inspector/src/shared/ui/tokens),
+> history and all. The inspector publishes it as
+> [`@evgkch/machjs-inspector/tokens.css`](https://www.npmjs.com/package/@evgkch/machjs-inspector).
+> This repository is archived and is not updated.
+
 # fsmjs tokens
 
 The shared design vocabulary of the fsmjs tools: palette, type, spacing steps, radii, state lanes
